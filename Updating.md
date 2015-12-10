@@ -1,4 +1,3 @@
-## Updating
 Steam Desktop Authenticator will prompt you to download updates automatically. You can also download the latest version from [the releases page](https://github.com/Jessecar96/SteamDesktopAuthenticator/releases).
 
 ### To update using the downloaded ZIP file
