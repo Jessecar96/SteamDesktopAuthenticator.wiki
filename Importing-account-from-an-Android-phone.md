@@ -11,3 +11,6 @@
 4. When a device is detected, it will start checking and extracting.
 5. If more than one account is detected on the phone, a dialog will popup asking you to choose one.
 6. When it's done, login to your account.
+
+You can safely remove phone-extracted accounts directly from the manifest, but **make sure it was extracted from your phone, or you will lose access to your account.**
+You can also have both your phone and SDA linked to your SG account at the same time.
