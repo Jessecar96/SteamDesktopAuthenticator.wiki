@@ -8,7 +8,7 @@ We will not explain this as it varies wildly between devices and you could easil
 2. Unzip the file and extract the "platform-tools" folder.
 3. Copy the entire contents of the "platform-tools" folder into your SDA folder.
 
-## How to import:
+## How to import
 
 1. Plug in your Android device with a USB cable, and make sure drivers are installed.
 2. Go to the settings app on your device, then click "About phone" or "About tablet", etc.
