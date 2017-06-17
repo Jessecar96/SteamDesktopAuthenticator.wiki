@@ -6,7 +6,7 @@ We will not explain this as it varies wildly between devices and you could easil
 ## Installing ADB
 1. Download the "SDK Platform-Tools for Windows" from https://developer.android.com/studio/releases/platform-tools.html
 2. Unzip the file and extract the "platform-tools" folder.
-3. Copy the entire contents of the "platform-tools" folder into your SDA folder.
+3. Copy the entire contents of the "platform-tools" folder into your SDA folder. You should now have adb.exe in the same folder as "Steam Desktop Authenticator.exe".
 
 ## How to import
 
